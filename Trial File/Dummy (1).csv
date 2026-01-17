@@ -1,0 +1,63 @@
+AIRPORT,,,,,
+Airport_code,Name,City,State,,
+LAX,Los Angeles Intl,Los Angeles,CA,,
+IAH,Houston Intercontinental,Houston,TX,,
+JFK,John F Kennedy Intl,New York,NY,,
+ORD,Chicago O'Hare Intl,Chicago,IL,,
+ATL,Hartsfield Jackson Intl,Atlanta,GA,,
+,,,,,
+FLIGHT,,,,,
+Flight_number,Airline,Weekdays,,,
+CO053,Continental Airlines,"Monday, Tuesday, Wednesday",,,
+DL072,Delta Air Lines,"Thursday, Friday, Saturday",,,
+AA101,American Airlines,"Monday, Wednesday, Friday",,,
+UA122,United Airlines,"Tuesday, Thursday, Saturday",,,
+WN148,Southwest Airlines,Daily,,,
+,,,,,
+FLIGHT_LEG,,,,,
+Flight_number,Leg_number,Departure_airport_code,Arrival_airport_code,Scheduled_departure_time,Scheduled_arrival_time
+CO053,1,IAH,LAX,8:00,10:30
+CO053,2,LAX,JFK,11:30,15:00
+AA101,1,IAH,LAX,8:30,11:00
+UA122,2,LAX,ORD,13:00,16:00
+WN148,3,ORD,JFK,16:30,18:00
+,,,,,
+FARE,,,,,
+Flight_number,Fare_code,Amount,Restrictions,,
+CO053,E,500,None,,
+CO053,E,300,None,,
+AA101,B,700,No Refund,,
+UA122,E,300,No Refund,,
+WN148,E,250,No Refund,,
+E = EKONOMI,B = BISNIS,,,,
+AIRPLANE_TYPE,,,,,
+Airplane_type_name,Max_seats,Company,,,
+Boeing737,150,Boeing ,,,
+Boeing787,180,Boeing ,,,
+Airbus320,200,Airbus,,,
+Airbus350,150,Airbus,,,
+Airbus380,200,Airbus,,,
+,,,,,
+CAN_LAND,,,,,
+Airplane_type_name,Airplane_code,,,,
+Boeing737,LAX,,,,
+Boeing787,IAH,,,,
+Airbus320,JFK,,,,
+Airbus350,ORD,,,,
+Airbus380,ATL,,,,
+,,,,,
+AIRPLANE,,,,,
+Airplane_id,Total_number_of_seats,Airplane_type,,,
+A1,150,Boeing737,,,
+A2,180,Boeing787,,,
+A3,200,Airbus320,,,
+A4,150,Airbus350,,,
+A5,200,Airbus380,,,
+,,,,,
+SEAT_RESERVATION,,,,,
+Flight_number,Leg_number,Date,Seat_number,Customer_name,Customer_phone
+CO053,1,10/31/2024,12A,Rifat,8123456789
+CO053,2,10/31/2024,15C,Nachla,898765421
+AA101,1,11/1/2024,22B,Wanda,8135792468
+UA122,2,11/1/2024,5A,Catherine,8246813579
+WN148,3,11/1/2024,8B,Johny,81122334455
